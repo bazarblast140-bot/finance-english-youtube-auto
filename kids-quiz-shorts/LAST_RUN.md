@@ -1,38 +1,37 @@
 # Last run
-- when   : 2026-11-29 08:07 UTC
-- slot   : morning
+- when   : 2026-11-29 08:10 UTC
+- slot   : noon
 - privacy: public
 - upload : success
 
 ## metadata
-- title: GK Quiz in Hindi | महाभारत के रचयिता के रूप में किस ऋषि का नाम लिया जाता है? 🤔 | GK Question Answer
-- duration_sec: 19.87
+- title: Science GK Quiz in Hindi | प्रकाश संश्लेषण के दौरान पौधा कौन सी गैस… 🤔 | Science GK Question Answer
+- duration_sec: 20.9
 - voice_engines: ['gemini']
-- youtube_url: https://youtube.com/shorts/UAYCbPFR0Nc
-- scheduled_for: 2026-11-30T02:00:00Z
+- youtube_url: https://youtube.com/shorts/nLMUY5nlEU0
+- scheduled_for: 2026-11-30T08:00:00Z
 
 ## upload output (tail)
 ```
-[upload] privacy=private + publishAt=2026-11-30T02:00:00Z
+[upload] privacy=private + publishAt=2026-11-30T08:00:00Z
 [upload] token scopes: youtube, youtube.force-ssl, youtube.readonly, youtube.upload
 [upload] channel: QUIZ PATHSHALA
-[upload] done -> https://youtube.com/shorts/UAYCbPFR0Nc
-[thumb] set OK -> UAYCbPFR0Nc
+[upload] done -> https://youtube.com/shorts/nLMUY5nlEU0
+[thumb] set OK -> nLMUY5nlEU0
 [upload] comment abhi skip: video private/scheduled hai (YouTube 403 deta). Public hone ke baad catch-up pending comment daalega.
 ```
 
 ## pick / hook (repeat + bank stock)
 ```
-[pick] stock quiz: 58/464 fresh (~14.5 din)
+[pick] stock quiz: 57/464 fresh (~14.2 din)
 [pick] stock paheli: 29/158 fresh (~29.0 din)
-[pick] सामान्य ज्ञान/g457: महाभारत के रचयिता के रूप में किस ऋषि का नाम लिया जाता है?
+[pick] विज्ञान/g383: प्रकाश संश्लेषण के दौरान पौधा कौन सी गैस हवा में छोड़ता है?
 [hook] on-screen: क्या आप सही जवाब दे पाएंगे?
 ```
 
 ## voice
 ```
-[tts] Gemini bad response (key#1): 'content'
-[tts] Gemini key#1 -> 429, 40s cooldown, agli key/retry
+[tts] Gemini key#1 -> 429 daily quota khatam, is run me band
 🎙  voice: gemini
 ```
 
