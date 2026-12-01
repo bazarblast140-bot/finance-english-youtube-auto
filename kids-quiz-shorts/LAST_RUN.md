@@ -1,31 +1,31 @@
 # Last run
-- when   : 2026-12-01 08:51 UTC
-- slot   : night
+- when   : 2026-12-01 19:29 UTC
+- slot   : morning
 - privacy: public
 - upload : success
 
 ## metadata
-- title: World GK Quiz in Hindi | इस्तांबुल किस जलडमरूमध्य के दोनों ओर बसा है? 🤔 | World GK Question Answer
-- duration_sec: 20.27
+- title: GK Quiz in Hindi | रामायण के मूल रचयिता के रूप में किसे माना जाता है? 🤔 | GK Question Answer
+- duration_sec: 20.7
 - voice_engines: ['gemini']
-- youtube_url: https://youtube.com/shorts/yZYbj6UpoV8
-- scheduled_for: 2026-12-01T15:00:00Z
+- youtube_url: https://youtube.com/shorts/phqBYHkhIGg
+- scheduled_for: 2026-12-02T02:00:00Z
 
 ## upload output (tail)
 ```
-[upload] privacy=private + publishAt=2026-12-01T15:00:00Z
+[upload] privacy=private + publishAt=2026-12-02T02:00:00Z
 [upload] token scopes: youtube, youtube.force-ssl, youtube.readonly, youtube.upload
 [upload] channel: QUIZ PATHSHALA
-[upload] done -> https://youtube.com/shorts/yZYbj6UpoV8
-[thumb] set OK -> yZYbj6UpoV8
+[upload] done -> https://youtube.com/shorts/phqBYHkhIGg
+[thumb] set OK -> phqBYHkhIGg
 [upload] comment abhi skip: video private/scheduled hai (YouTube 403 deta). Public hone ke baad catch-up pending comment daalega.
 ```
 
 ## pick / hook (repeat + bank stock)
 ```
-[pick] stock quiz: 51/464 fresh (~12.8 din)
+[pick] stock quiz: 50/464 fresh (~12.5 din)
 [pick] stock paheli: 27/158 fresh (~27.0 din)
-[pick] दुनिया/g420: इस्तांबुल किस जलडमरूमध्य के दोनों ओर बसा है?
+[pick] सामान्य ज्ञान/g456: रामायण के मूल रचयिता के रूप में किसे माना जाता है?
 [hook] on-screen: क्या आप सही जवाब दे पाएंगे?
 ```
 
