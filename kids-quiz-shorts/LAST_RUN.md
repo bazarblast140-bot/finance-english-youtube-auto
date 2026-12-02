@@ -1,39 +1,39 @@
 # Last run
-- when   : 2026-12-02 12:36 UTC
-- slot   : morning
+- when   : 2026-12-02 13:43 UTC
+- slot   : noon
 - privacy: public
 - upload : success
 
 ## metadata
-- title: GK Quiz in Hindi | 'सत्य के प्रयोग' किसकी आत्मकथा है? 🤔 | GK Question Answer
-- duration_sec: 20.53
-- voice_engines: ['elevenlabs', 'gemini']
-- youtube_url: https://youtube.com/shorts/Zd7MeA9i0Ec
-- scheduled_for: 2026-12-03T02:00:00Z
+- title: Science GK Quiz in Hindi | अंतरराष्ट्रीय खगोलीय संघ के अनुसार सौरमंड… 🤔 | Science GK Question Answer
+- duration_sec: 21.03
+- voice_engines: ['gemini']
+- youtube_url: https://youtube.com/shorts/sGRTonRuZS8
+- scheduled_for: 2026-12-03T08:00:00Z
 
 ## upload output (tail)
 ```
-[upload] privacy=private + publishAt=2026-12-03T02:00:00Z
+[upload] privacy=private + publishAt=2026-12-03T08:00:00Z
 [upload] token scopes: youtube, youtube.force-ssl, youtube.readonly, youtube.upload
 [upload] channel: QUIZ PATHSHALA
-[upload] done -> https://youtube.com/shorts/Zd7MeA9i0Ec
-[thumb] set OK -> Zd7MeA9i0Ec
+[upload] done -> https://youtube.com/shorts/sGRTonRuZS8
+[thumb] set OK -> sGRTonRuZS8
 [upload] comment abhi skip: video private/scheduled hai (YouTube 403 deta). Public hone ke baad catch-up pending comment daalega.
 ```
 
 ## pick / hook (repeat + bank stock)
 ```
-[pick] stock quiz: 46/464 fresh (~11.5 din)
+[pick] stock quiz: 45/464 fresh (~11.2 din)
 [pick] stock paheli: 26/158 fresh (~26.0 din)
-[pick] सामान्य ज्ञान/g462: 'सत्य के प्रयोग' किसकी आत्मकथा है?
+[pick] विज्ञान/g402: अंतरराष्ट्रीय खगोलीय संघ के अनुसार सौरमंडल में ग्रह कितने हैं?
 [hook] on-screen: क्या आप सही जवाब दे पाएंगे?
 ```
 
 ## voice
 ```
 [tts] Gemini bad response (key#1): 'content'
-[tts] Gemini bad response (key#1): 'content'
-🎙  voice: elevenlabs, gemini
+[tts] Gemini key#1 -> 429 daily quota khatam, is run me band
+🎙  voice: gemini
 ```
 
 ## telegram
