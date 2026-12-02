@@ -1811,10 +1811,11 @@
   },
   "noon|2026-12-03": {
    "attempts": 1,
-   "state": "dispatched",
+   "state": "uploaded",
    "dispatched_at": "2026-12-02T13:41:56Z",
    "quota_day": "2026-12-02",
-   "counts_quota": true
+   "counts_quota": true,
+   "uploaded_at": "2026-12-02T15:26:51Z"
   },
   "paheli|2026-10-03": {
    "attempts": 1,
