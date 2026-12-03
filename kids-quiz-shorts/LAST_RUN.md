@@ -1,23 +1,23 @@
 # Last run
-- when   : 2026-12-03 18:18 UTC
-- slot   : evening
+- when   : 2026-12-03 18:24 UTC
+- slot   : paheli
 - privacy: public
 - upload : success
 
 ## metadata
-- title: India GK Quiz in Hindi | कुतुब मीनार का निर्माण किस सुल्तान ने शुरू कर… 🤔 | India GK Question Answer
-- duration_sec: 20.87
-- voice_engines: ['elevenlabs', 'gemini']
-- youtube_url: https://youtube.com/shorts/goGJXrAD8eU
-- scheduled_for: 2026-12-04T12:00:00Z
+- title: Hindi Paheli Quiz | ऊब या नींद हो तो मुँह बिना बुलाए अपने आप खुल जाए। वो क्य… 🤔 | Paheli with Answer
+- duration_sec: 22.7
+- voice_engines: ['gemini']
+- youtube_url: https://youtube.com/shorts/4bfBy2XVkpc
+- scheduled_for: 2026-12-04T10:30:00Z
 
 ## upload output (tail)
 ```
-[upload] privacy=private + publishAt=2026-12-04T12:00:00Z
+[upload] privacy=private + publishAt=2026-12-04T10:30:00Z
 [upload] token scopes: youtube, youtube.force-ssl, youtube.readonly, youtube.upload
 [upload] channel: QUIZ PATHSHALA
-[upload] done -> https://youtube.com/shorts/goGJXrAD8eU
-[thumb] set OK -> goGJXrAD8eU
+[upload] done -> https://youtube.com/shorts/4bfBy2XVkpc
+[thumb] set OK -> 4bfBy2XVkpc
 [upload] comment abhi skip: video private/scheduled hai (YouTube 403 deta). Public hone ke baad catch-up pending comment daalega.
 ```
 
@@ -25,16 +25,13 @@
 ```
 [pick] stock quiz: 40/464 fresh (~10.0 din)
 [pick] stock paheli: 25/158 fresh (~25.0 din)
-[pick] भारत/g367: कुतुब मीनार का निर्माण किस सुल्तान ने शुरू करवाया?
+[pick] पहेली/ph142: ऊब या नींद हो तो मुँह बिना बुलाए अपने आप खुल जाए। वो क्या है?
 [hook] on-screen: क्या आप सही जवाब दे पाएंगे?
 ```
 
 ## voice
 ```
-[tts] Gemini key#1 -> 429 daily quota khatam, is run me band
-[tts] Gemini bad response (key#2): 'content'
-[tts] Gemini bad response (key#2): 'content'
-🎙  voice: elevenlabs, gemini
+🎙  voice: gemini
 ```
 
 ## telegram
