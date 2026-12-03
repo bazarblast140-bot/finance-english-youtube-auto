@@ -1369,6 +1369,13 @@
    "counts_quota": true,
    "uploaded_at": "2026-12-02T12:34:26Z"
   },
+  "night|2026-12-03": {
+   "attempts": 1,
+   "state": "dispatched",
+   "dispatched_at": "2026-12-03T14:26:41Z",
+   "quota_day": "2026-12-03",
+   "counts_quota": true
+  },
   "noon|2026-10-03": {
    "attempts": 1,
    "state": "uploaded",
