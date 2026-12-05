@@ -1,37 +1,37 @@
 # Last run
 - when   : 2026-12-05 10:54 UTC
-- slot   : noon
+- slot   : morning
 - privacy: public
 - upload : success
 
 ## metadata
-- title: Science GK Quiz in Hindi | मानव हृदय में रक्त के कक्ष कुल कितने होते… 🤔 | Science GK Question Answer
-- duration_sec: 19.27
+- title: GK Quiz in Hindi | 'बर्डमैन ऑफ़ इंडिया' किसे कहा जाता है? 🤔 | GK Question Answer
+- duration_sec: 20.27
 - voice_engines: ['gemini']
-- youtube_url: https://youtube.com/shorts/1IejL0bAkhE
-- scheduled_for: 2026-12-06T08:00:00Z
+- youtube_url: https://youtube.com/shorts/BLa_AhLevGE
+- scheduled_for: 2026-12-06T02:00:00Z
 
 ## upload output (tail)
 ```
-[upload] privacy=private + publishAt=2026-12-06T08:00:00Z
+[upload] privacy=private + publishAt=2026-12-06T02:00:00Z
 [upload] token scopes: youtube, youtube.force-ssl, youtube.readonly, youtube.upload
 [upload] channel: QUIZ PATHSHALA
-[upload] done -> https://youtube.com/shorts/1IejL0bAkhE
-[thumb] set OK -> 1IejL0bAkhE
+[upload] done -> https://youtube.com/shorts/BLa_AhLevGE
+[thumb] set OK -> BLa_AhLevGE
 [upload] comment abhi skip: video private/scheduled hai (YouTube 403 deta). Public hone ke baad catch-up pending comment daalega.
 ```
 
 ## pick / hook (repeat + bank stock)
 ```
-[pick] stock quiz: 34/464 fresh (~8.5 din)
+[pick] stock quiz: 35/464 fresh (~8.8 din)
 [pick] stock paheli: 23/158 fresh (~23.0 din)
-[pick] विज्ञान/g378: मानव हृदय में रक्त के कक्ष कुल कितने होते हैं?
+[pick] सामान्य ज्ञान/g463: 'बर्डमैन ऑफ़ इंडिया' किसे कहा जाता है?
 [hook] on-screen: क्या आप सही जवाब दे पाएंगे?
 ```
 
 ## voice
 ```
-[tts] Gemini key#1 -> 429 daily quota khatam, is run me band
+[tts] Gemini key#1 request failed: ReadTimeout
 🎙  voice: gemini
 ```
 
