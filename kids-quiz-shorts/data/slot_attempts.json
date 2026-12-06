@@ -483,10 +483,11 @@
   },
   "evening|2026-12-07": {
    "attempts": 1,
-   "state": "dispatched",
+   "state": "uploaded",
    "dispatched_at": "2026-12-06T09:26:05Z",
    "quota_day": "2026-12-06",
-   "counts_quota": true
+   "counts_quota": true,
+   "uploaded_at": "2026-12-06T10:26:41Z"
   },
   "morning|2026-10-04": {
    "attempts": 1,
@@ -970,10 +971,11 @@
   },
   "morning|2026-12-07": {
    "attempts": 1,
-   "state": "dispatched",
+   "state": "uploaded",
    "dispatched_at": "2026-12-06T09:26:05Z",
    "quota_day": "2026-12-06",
-   "counts_quota": true
+   "counts_quota": true,
+   "uploaded_at": "2026-12-06T10:26:41Z"
   },
   "night|2026-10-03": {
    "attempts": 1,
@@ -2433,10 +2435,11 @@
   },
   "paheli|2026-12-07": {
    "attempts": 1,
-   "state": "dispatched",
+   "state": "uploaded",
    "dispatched_at": "2026-12-06T09:26:05Z",
    "quota_day": "2026-12-06",
-   "counts_quota": true
+   "counts_quota": true,
+   "uploaded_at": "2026-12-06T10:26:41Z"
   }
  }
 }
