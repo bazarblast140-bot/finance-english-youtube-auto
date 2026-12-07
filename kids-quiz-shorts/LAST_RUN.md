@@ -1,31 +1,31 @@
 # Last run
 - when   : 2026-12-07 09:02 UTC
-- slot   : noon
+- slot   : paheli
 - privacy: public
 - upload : success
 
 ## metadata
-- title: Science GK Quiz in Hindi | हीमोग्लोबिन बनाने के लिए शरीर को मुख्य रू… 🤔 | Science GK Question Answer
-- duration_sec: 20.53
+- title: Hindi Paheli Quiz | बिस्तर के चारों ओर की जाली मच्छर को रोक दे। वो जाली क्या… 🤔 | Paheli with Answer
+- duration_sec: 22.63
 - voice_engines: ['gemini']
-- youtube_url: https://youtube.com/shorts/37Eb9odcHj0
-- scheduled_for: 2026-12-08T08:00:00Z
+- youtube_url: https://youtube.com/shorts/DXEXIhpF4Qc
+- scheduled_for: 2026-12-08T10:30:00Z
 
 ## upload output (tail)
 ```
-[upload] privacy=private + publishAt=2026-12-08T08:00:00Z
+[upload] privacy=private + publishAt=2026-12-08T10:30:00Z
 [upload] token scopes: youtube, youtube.force-ssl, youtube.readonly, youtube.upload
 [upload] channel: QUIZ PATHSHALA
-[upload] done -> https://youtube.com/shorts/37Eb9odcHj0
-[thumb] set OK -> 37Eb9odcHj0
+[upload] done -> https://youtube.com/shorts/DXEXIhpF4Qc
+[thumb] set OK -> DXEXIhpF4Qc
 [upload] comment abhi skip: video private/scheduled hai (YouTube 403 deta). Public hone ke baad catch-up pending comment daalega.
 ```
 
 ## pick / hook (repeat + bank stock)
 ```
-[pick] stock quiz: 26/464 fresh (~6.5 din) — WARNING: 7 din se kam. Naye sawaal data/questions.json me jodo; tab tak sabse purane sawaal (least-recently-used) dobara jaayenge.
+[pick] stock quiz: 25/464 fresh (~6.2 din) — WARNING: 7 din se kam. Naye sawaal data/questions.json me jodo; tab tak sabse purane sawaal (least-recently-used) dobara jaayenge.
 [pick] stock paheli: 21/158 fresh (~21.0 din)
-[pick] विज्ञान/g393: हीमोग्लोबिन बनाने के लिए शरीर को मुख्य रूप से कौन सा खनिज चाहिए?
+[pick] पहेली/ph149: बिस्तर के चारों ओर की जाली मच्छर को रोक दे। वो जाली क्या है?
 [hook] on-screen: क्या आप सही जवाब दे पाएंगे?
 ```
 
