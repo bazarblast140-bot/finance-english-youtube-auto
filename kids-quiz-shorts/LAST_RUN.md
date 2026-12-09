@@ -1,38 +1,41 @@
 # Last run
-- when   : 2026-12-09 11:43 UTC
-- slot   : paheli
+- when   : 2026-12-09 11:45 UTC
+- slot   : evening
 - privacy: public
 - upload : success
 
 ## metadata
-- title: Hindi Paheli Quiz | पेंसिल से हुई ग़लती को रगड़कर मिटा दे। वो छोटी चीज़ क्या… 🤔 | Paheli with Answer
-- duration_sec: 21.27
-- voice_engines: ['gemini']
-- youtube_url: https://youtube.com/shorts/KR1wvAbIS7Q
-- scheduled_for: 2026-12-10T10:30:00Z
+- title: India GK Quiz in Hindi | दिल्ली का लाल क़िला किस मुग़ल बादशाह ने बनवाय… 🤔 | India GK Question Answer
+- duration_sec: 19.27
+- voice_engines: ['elevenlabs', 'gemini']
+- youtube_url: https://youtube.com/shorts/iVH-d4dTpbw
+- scheduled_for: 2026-12-10T12:00:00Z
 
 ## upload output (tail)
 ```
-[upload] privacy=private + publishAt=2026-12-10T10:30:00Z
+[upload] privacy=private + publishAt=2026-12-10T12:00:00Z
 [upload] token scopes: youtube, youtube.force-ssl, youtube.readonly, youtube.upload
 [upload] channel: QUIZ PATHSHALA
-[upload] done -> https://youtube.com/shorts/KR1wvAbIS7Q
-[thumb] set OK -> KR1wvAbIS7Q
+[upload] done -> https://youtube.com/shorts/iVH-d4dTpbw
+[thumb] set OK -> iVH-d4dTpbw
 [upload] comment abhi skip: video private/scheduled hai (YouTube 403 deta). Public hone ke baad catch-up pending comment daalega.
 ```
 
 ## pick / hook (repeat + bank stock)
 ```
-[pick] stock quiz: 17/464 fresh (~4.2 din) — WARNING: 7 din se kam. Naye sawaal data/questions.json me jodo; tab tak sabse purane sawaal (least-recently-used) dobara jaayenge.
+[pick] stock quiz: 16/464 fresh (~4.0 din) — WARNING: 7 din se kam. Naye sawaal data/questions.json me jodo; tab tak sabse purane sawaal (least-recently-used) dobara jaayenge.
 [pick] stock paheli: 19/158 fresh (~19.0 din)
-[pick] पहेली/ph146: पेंसिल से हुई ग़लती को रगड़कर मिटा दे। वो छोटी चीज़ क्या है?
+[pick] भारत/g368: दिल्ली का लाल क़िला किस मुग़ल बादशाह ने बनवाया?
 [hook] on-screen: क्या आप सही जवाब दे पाएंगे?
 ```
 
 ## voice
 ```
-[tts] Gemini key#1 -> 429 daily quota khatam, is run me band
-🎙  voice: gemini
+[tts] Gemini bad response (key#1): 'content'
+[tts] Gemini key#1 request failed: ReadTimeout
+[tts] Gemini bad response (key#2): 'content'
+[tts] Gemini key#2 -> 429 daily quota khatam, is run me band
+🎙  voice: elevenlabs, gemini
 ```
 
 ## telegram
