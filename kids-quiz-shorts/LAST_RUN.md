@@ -1,37 +1,39 @@
 # Last run
-- when   : 2026-12-10 08:08 UTC
-- slot   : night
+- when   : 2026-12-10 09:59 UTC
+- slot   : morning
 - privacy: public
 - upload : success
 
 ## metadata
-- title: World GK Quiz in Hindi | रूस की राजधानी कौन सी है? 🤔 | World GK Question Answer
-- duration_sec: 18.73
-- voice_engines: ['gemini']
-- youtube_url: https://youtube.com/shorts/04-on0aXdj4
-- scheduled_for: 2026-12-10T15:00:00Z
+- title: GK Quiz in Hindi | 'मेघदूत' काव्य के कवि कौन हैं? 🤔 | GK Question Answer
+- duration_sec: 18.87
+- voice_engines: ['elevenlabs', 'gemini']
+- youtube_url: https://youtube.com/shorts/lSefdcVi4so
+- scheduled_for: 2026-12-11T02:00:00Z
 
 ## upload output (tail)
 ```
-[upload] privacy=private + publishAt=2026-12-10T15:00:00Z
+[upload] privacy=private + publishAt=2026-12-11T02:00:00Z
 [upload] token scopes: youtube, youtube.force-ssl, youtube.readonly, youtube.upload
 [upload] channel: QUIZ PATHSHALA
-[upload] done -> https://youtube.com/shorts/04-on0aXdj4
-[thumb] set OK -> 04-on0aXdj4
+[upload] done -> https://youtube.com/shorts/lSefdcVi4so
+[thumb] set OK -> lSefdcVi4so
 [upload] comment abhi skip: video private/scheduled hai (YouTube 403 deta). Public hone ke baad catch-up pending comment daalega.
 ```
 
 ## pick / hook (repeat + bank stock)
 ```
-[pick] stock quiz: 15/464 fresh (~3.8 din) — WARNING: 7 din se kam. Naye sawaal data/questions.json me jodo; tab tak sabse purane sawaal (least-recently-used) dobara jaayenge.
+[pick] stock quiz: 14/464 fresh (~3.5 din) — WARNING: 7 din se kam. Naye sawaal data/questions.json me jodo; tab tak sabse purane sawaal (least-recently-used) dobara jaayenge.
 [pick] stock paheli: 18/158 fresh (~18.0 din)
-[pick] दुनिया/g410: रूस की राजधानी कौन सी है?
+[pick] सामान्य ज्ञान/g458: 'मेघदूत' काव्य के कवि कौन हैं?
 [hook] on-screen: क्या आप सही जवाब दे पाएंगे?
 ```
 
 ## voice
 ```
-🎙  voice: gemini
+[tts] Gemini bad response (key#1): 'content'
+[tts] Gemini bad response (key#1): 'content'
+🎙  voice: elevenlabs, gemini
 ```
 
 ## telegram
