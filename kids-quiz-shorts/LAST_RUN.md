@@ -1,38 +1,39 @@
 # Last run
 - when   : 2026-12-11 09:56 UTC
-- slot   : evening
+- slot   : paheli
 - privacy: public
 - upload : success
 
 ## metadata
-- title: India GK Quiz in Hindi | जलियांवाला बाग में गोलियाँ चलवाने का आदेश किस… 🤔 | India GK Question Answer
-- duration_sec: 21.07
+- title: Hindi Paheli Quiz | लंबी सूंड से पानी खींचे और बड़े कान हिलाए। वो कौन सा जान… 🤔 | Paheli with Answer
+- duration_sec: 24.07
 - voice_engines: ['elevenlabs', 'gemini']
-- youtube_url: https://youtube.com/shorts/7jQZGvqvCFU
-- scheduled_for: 2026-12-12T12:00:00Z
+- youtube_url: https://youtube.com/shorts/0-v1rpeiR38
+- scheduled_for: 2026-12-12T10:30:00Z
 
 ## upload output (tail)
 ```
-[upload] privacy=private + publishAt=2026-12-12T12:00:00Z
+[upload] privacy=private + publishAt=2026-12-12T10:30:00Z
 [upload] token scopes: youtube, youtube.force-ssl, youtube.readonly, youtube.upload
 [upload] channel: QUIZ PATHSHALA
-[upload] done -> https://youtube.com/shorts/7jQZGvqvCFU
-[thumb] set OK -> 7jQZGvqvCFU
+[upload] done -> https://youtube.com/shorts/0-v1rpeiR38
+[thumb] set OK -> 0-v1rpeiR38
 [upload] comment abhi skip: video private/scheduled hai (YouTube 403 deta). Public hone ke baad catch-up pending comment daalega.
 ```
 
 ## pick / hook (repeat + bank stock)
 ```
-[pick] stock quiz: 8/464 fresh (~2.0 din) — WARNING: 7 din se kam. Naye sawaal data/questions.json me jodo; tab tak sabse purane sawaal (least-recently-used) dobara jaayenge.
+[pick] stock quiz: 9/464 fresh (~2.2 din) — WARNING: 7 din se kam. Naye sawaal data/questions.json me jodo; tab tak sabse purane sawaal (least-recently-used) dobara jaayenge.
 [pick] stock paheli: 17/158 fresh (~17.0 din)
-[pick] भारत/g363: जलियांवाला बाग में गोलियाँ चलवाने का आदेश किसने दिया?
+[pick] पहेली/ph137: लंबी सूंड से पानी खींचे और बड़े कान हिलाए। वो कौन सा जानवर है?
 [hook] on-screen: क्या आप सही जवाब दे पाएंगे?
 ```
 
 ## voice
 ```
+[tts] Gemini bad response (key#1): 'content'
+[tts] Gemini bad response (key#1): 'content'
 [tts] Gemini key#1 -> 429 daily quota khatam, is run me band
-[tts] Gemini key#2 -> 429 daily quota khatam, is run me band
 🎙  voice: elevenlabs, gemini
 ```
 
