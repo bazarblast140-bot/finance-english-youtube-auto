@@ -1,38 +1,39 @@
 # Last run
-- when   : 2026-12-11 09:39 UTC
-- slot   : night
+- when   : 2026-12-11 09:50 UTC
+- slot   : morning
 - privacy: public
 - upload : success
 
 ## metadata
-- title: World GK Quiz in Hindi | किस शहर को 'सात पहाड़ियों का शहर' कहा जाता है? 🤔 | World GK Question Answer
-- duration_sec: 19.77
+- title: GK Quiz in Hindi | बास्केटबॉल में एक टीम के कितने खिलाड़ी कोर्ट पर खेलते हैं? 🤔 | GK Question Answer
+- duration_sec: 19.87
 - voice_engines: ['elevenlabs', 'gemini']
-- youtube_url: https://youtube.com/shorts/YHTj1pG6nK8
-- scheduled_for: 2026-12-11T15:00:00Z
+- youtube_url: https://youtube.com/shorts/kaNwxUipBIw
+- scheduled_for: 2026-12-12T02:00:00Z
 
 ## upload output (tail)
 ```
-[upload] privacy=private + publishAt=2026-12-11T15:00:00Z
+[upload] privacy=private + publishAt=2026-12-12T02:00:00Z
 [upload] token scopes: youtube, youtube.force-ssl, youtube.readonly, youtube.upload
 [upload] channel: QUIZ PATHSHALA
-[upload] done -> https://youtube.com/shorts/YHTj1pG6nK8
-[thumb] set OK -> YHTj1pG6nK8
+[upload] done -> https://youtube.com/shorts/kaNwxUipBIw
+[thumb] set OK -> kaNwxUipBIw
 [upload] comment abhi skip: video private/scheduled hai (YouTube 403 deta). Public hone ke baad catch-up pending comment daalega.
 ```
 
 ## pick / hook (repeat + bank stock)
 ```
-[pick] stock quiz: 11/464 fresh (~2.8 din) — WARNING: 7 din se kam. Naye sawaal data/questions.json me jodo; tab tak sabse purane sawaal (least-recently-used) dobara jaayenge.
+[pick] stock quiz: 10/464 fresh (~2.5 din) — WARNING: 7 din se kam. Naye sawaal data/questions.json me jodo; tab tak sabse purane sawaal (least-recently-used) dobara jaayenge.
 [pick] stock paheli: 17/158 fresh (~17.0 din)
-[pick] दुनिया/g319: किस शहर को 'सात पहाड़ियों का शहर' कहा जाता है?
+[pick] सामान्य ज्ञान/g446: बास्केटबॉल में एक टीम के कितने खिलाड़ी कोर्ट पर खेलते हैं?
 [hook] on-screen: क्या आप सही जवाब दे पाएंगे?
 ```
 
 ## voice
 ```
-[tts] Gemini key#1 request failed: ReadTimeout
 [tts] Gemini bad response (key#1): 'content'
+[tts] Gemini bad response (key#1): 'content'
+[tts] Gemini key#1 -> 429 daily quota khatam, is run me band
 🎙  voice: elevenlabs, gemini
 ```
 
