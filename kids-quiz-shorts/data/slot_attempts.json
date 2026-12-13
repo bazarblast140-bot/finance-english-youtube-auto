@@ -539,10 +539,11 @@
   },
   "evening|2026-12-14": {
    "attempts": 1,
-   "state": "dispatched",
+   "state": "uploaded",
    "dispatched_at": "2026-12-13T08:36:53Z",
    "quota_day": "2026-12-13",
-   "counts_quota": true
+   "counts_quota": true,
+   "uploaded_at": "2026-12-13T18:22:15Z"
   },
   "morning|2026-10-04": {
    "attempts": 1,
