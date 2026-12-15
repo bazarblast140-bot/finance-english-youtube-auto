@@ -1,23 +1,23 @@
 # Last run
-- when   : 2026-12-15 11:39 UTC
-- slot   : morning
+- when   : 2026-12-15 12:47 UTC
+- slot   : noon
 - privacy: public
 - upload : success
 
 ## metadata
-- title: GK Quiz in Hindi | गिरगिट रंग क्यों बदलता है? 🤔 | GK Question Answer
-- duration_sec: 20.87
-- voice_engines: ['gemini']
-- youtube_url: https://youtube.com/shorts/L-MSHewJiIQ
-- scheduled_for: 2026-12-16T02:00:00Z
+- title: Science GK Quiz in Hindi | दुनिया की सबसे तेज़ चीज़ कौन सी है? 🤔 | Science GK Question Answer
+- duration_sec: 18.3
+- voice_engines: ['elevenlabs', 'gemini']
+- youtube_url: https://youtube.com/shorts/VAdbBdowmsw
+- scheduled_for: 2026-12-16T08:00:00Z
 
 ## upload output (tail)
 ```
-[upload] privacy=private + publishAt=2026-12-16T02:00:00Z
+[upload] privacy=private + publishAt=2026-12-16T08:00:00Z
 [upload] token scopes: youtube, youtube.force-ssl, youtube.readonly, youtube.upload
 [upload] channel: QUIZ PATHSHALA
-[upload] done -> https://youtube.com/shorts/L-MSHewJiIQ
-[thumb] set OK -> L-MSHewJiIQ
+[upload] done -> https://youtube.com/shorts/VAdbBdowmsw
+[thumb] set OK -> VAdbBdowmsw
 [upload] comment abhi skip: video private/scheduled hai (YouTube 403 deta). Public hone ke baad catch-up pending comment daalega.
 ```
 
@@ -25,14 +25,16 @@
 ```
 [pick] stock quiz: 0/464 fresh (~0.0 din) — WARNING: 7 din se kam. Naye sawaal data/questions.json me jodo; tab tak sabse purane sawaal (least-recently-used) dobara jaayenge.
 [pick] stock paheli: 13/158 fresh (~13.0 din)
-[pick] reuse (cooldown poora): g029 last 2026-08-29
-[pick] सामान्य ज्ञान/g029: गिरगिट रंग क्यों बदलता है?
+[pick] reuse (cooldown poora): g012 last 2026-08-29
+[pick] विज्ञान/g012: दुनिया की सबसे तेज़ चीज़ कौन सी है?
 [hook] on-screen: क्या आप सही जवाब दे पाएंगे?
 ```
 
 ## voice
 ```
-🎙  voice: gemini
+[tts] Gemini bad response (key#1): 'content'
+[tts] Gemini bad response (key#1): 'content'
+🎙  voice: elevenlabs, gemini
 ```
 
 ## telegram
