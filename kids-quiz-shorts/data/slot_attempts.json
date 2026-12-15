@@ -1105,6 +1105,13 @@
    "counts_quota": true,
    "uploaded_at": "2026-12-14T15:41:54Z"
   },
+  "morning|2026-12-16": {
+   "attempts": 1,
+   "state": "dispatched",
+   "dispatched_at": "2026-12-15T11:35:10Z",
+   "quota_day": "2026-12-15",
+   "counts_quota": true
+  },
   "night|2026-10-03": {
    "attempts": 1,
    "state": "uploaded",
@@ -1659,10 +1666,11 @@
   },
   "night|2026-12-15": {
    "attempts": 1,
-   "state": "dispatched",
+   "state": "uploaded",
    "dispatched_at": "2026-12-15T09:27:29Z",
    "quota_day": "2026-12-15",
-   "counts_quota": true
+   "counts_quota": true,
+   "uploaded_at": "2026-12-15T11:35:10Z"
   },
   "noon|2026-10-03": {
    "attempts": 1,
