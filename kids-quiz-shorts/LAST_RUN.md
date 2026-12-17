@@ -1,23 +1,23 @@
 # Last run
-- when   : 2026-12-17 10:33 UTC
-- slot   : morning
+- when   : 2026-12-17 10:36 UTC
+- slot   : noon
 - privacy: public
 - upload : success
 
 ## metadata
-- title: GK Quiz in Hindi | कंप्यूटर के जनक किसे कहा जाता है? 🤔 | GK Question Answer
-- duration_sec: 18.97
+- title: Science GK Quiz in Hindi | पौधों में जड़ से पत्तियों तक पानी किस ऊतक… 🤔 | Science GK Question Answer
+- duration_sec: 21.4
 - voice_engines: ['gemini']
-- youtube_url: https://youtube.com/shorts/K91v52DsPQU
-- scheduled_for: 2026-12-18T02:00:00Z
+- youtube_url: https://youtube.com/shorts/G1Jtcs0998Q
+- scheduled_for: 2026-12-18T08:00:00Z
 
 ## upload output (tail)
 ```
-[upload] privacy=private + publishAt=2026-12-18T02:00:00Z
+[upload] privacy=private + publishAt=2026-12-18T08:00:00Z
 [upload] token scopes: youtube, youtube.force-ssl, youtube.readonly, youtube.upload
 [upload] channel: QUIZ PATHSHALA
-[upload] done -> https://youtube.com/shorts/K91v52DsPQU
-[thumb] set OK -> K91v52DsPQU
+[upload] done -> https://youtube.com/shorts/G1Jtcs0998Q
+[thumb] set OK -> G1Jtcs0998Q
 [upload] comment abhi skip: video private/scheduled hai (YouTube 403 deta). Public hone ke baad catch-up pending comment daalega.
 ```
 
@@ -25,13 +25,15 @@
 ```
 [pick] stock quiz: 0/464 fresh (~0.0 din) — WARNING: 7 din se kam. Naye sawaal data/questions.json me jodo; tab tak sabse purane sawaal (least-recently-used) dobara jaayenge.
 [pick] stock paheli: 11/158 fresh (~11.0 din)
-[pick] reuse (cooldown poora): g076 last 2026-08-31
-[pick] सामान्य ज्ञान/g076: कंप्यूटर के जनक किसे कहा जाता है?
+[pick] reuse (cooldown poora): g090 last 2026-08-31
+[pick] विज्ञान/g090: पौधों में जड़ से पत्तियों तक पानी किस ऊतक से पहुँचता है?
 [hook] on-screen: क्या आप सही जवाब दे पाएंगे?
 ```
 
 ## voice
 ```
+[tts] Gemini bad response (key#1): 'content'
+[tts] Gemini key#1 -> 429 daily quota khatam, is run me band
 🎙  voice: gemini
 ```
 
