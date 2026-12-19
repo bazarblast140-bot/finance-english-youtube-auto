@@ -1178,10 +1178,11 @@
   },
   "morning|2026-12-20": {
    "attempts": 1,
-   "state": "dispatched",
+   "state": "uploaded",
    "dispatched_at": "2026-12-19T08:30:03Z",
    "quota_day": "2026-12-19",
-   "counts_quota": true
+   "counts_quota": true,
+   "uploaded_at": "2026-12-19T08:35:35Z"
   },
   "night|2026-10-03": {
    "attempts": 1,
