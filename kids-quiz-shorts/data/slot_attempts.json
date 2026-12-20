@@ -2994,10 +2994,11 @@
   },
   "paheli|2026-12-21": {
    "attempts": 1,
-   "state": "dispatched",
+   "state": "uploaded",
    "dispatched_at": "2026-12-20T13:24:32Z",
    "quota_day": "2026-12-20",
-   "counts_quota": true
+   "counts_quota": true,
+   "uploaded_at": "2026-12-20T13:32:33Z"
   }
  }
 }
