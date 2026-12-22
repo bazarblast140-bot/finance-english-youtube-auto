@@ -1226,10 +1226,11 @@
   },
   "morning|2026-12-23": {
    "attempts": 1,
-   "state": "dispatched",
+   "state": "uploaded",
    "dispatched_at": "2026-12-22T08:03:04Z",
    "quota_day": "2026-12-22",
-   "counts_quota": true
+   "counts_quota": true,
+   "uploaded_at": "2026-12-22T08:11:07Z"
   },
   "night|2026-10-03": {
    "attempts": 1,
