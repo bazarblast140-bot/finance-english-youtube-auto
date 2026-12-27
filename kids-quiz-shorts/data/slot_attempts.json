@@ -1961,10 +1961,11 @@
   },
   "night|2026-12-27": {
    "attempts": 1,
-   "state": "dispatched",
+   "state": "uploaded",
    "dispatched_at": "2026-12-27T08:53:04Z",
    "quota_day": "2026-12-27",
-   "counts_quota": true
+   "counts_quota": true,
+   "uploaded_at": "2026-12-27T08:58:33Z"
   },
   "noon|2026-10-03": {
    "attempts": 1,
