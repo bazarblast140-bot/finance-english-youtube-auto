@@ -2682,10 +2682,11 @@
   },
   "noon|2026-12-30": {
    "attempts": 1,
-   "state": "dispatched",
+   "state": "uploaded",
    "dispatched_at": "2026-12-29T11:05:41Z",
    "quota_day": "2026-12-29",
-   "counts_quota": true
+   "counts_quota": true,
+   "uploaded_at": "2026-12-29T11:16:09Z"
   },
   "paheli|2026-10-03": {
    "attempts": 1,
