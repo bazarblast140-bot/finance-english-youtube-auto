@@ -1402,10 +1402,11 @@
   },
   "morning|2027-01-03": {
    "attempts": 1,
-   "state": "dispatched",
+   "state": "uploaded",
    "dispatched_at": "2027-01-02T08:25:57Z",
    "quota_day": "2027-01-02",
-   "counts_quota": true
+   "counts_quota": true,
+   "uploaded_at": "2027-01-02T08:33:50Z"
   },
   "night|2026-10-03": {
    "attempts": 1,
